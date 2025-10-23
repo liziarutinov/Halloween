@@ -1,0 +1,19 @@
+@font-face {
+    font-family: 'spooky';
+    src: url(MeltedMonster.ttf);
+}
+
+h1 {
+    font-family: spooky;
+    color: black;
+    text-align: center;
+}
+
+body {
+    background-image: url(halloween-background.jpg);
+    background-size: cover;
+}
+
+
+
+
